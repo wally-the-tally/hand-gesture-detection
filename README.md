@@ -3,6 +3,7 @@
 This repository is for a learning project I undertook to challenge myself to learn about machine learning algorithms. This project tested my ability to build, train and test a CNN(Convolutional Neural Network). The
 goal of the model is to be able to translate a hand sign(sign language) into its correponding character.
 For example:
+
 <img width="416" height="416" alt="image" src="https://github.com/user-attachments/assets/2059265b-2c36-409e-827a-63e3d582b496" />
 
 Should translate into "L"
